@@ -1,0 +1,62 @@
+# =========================
+# Build output
+# =========================
+build/
+out/
+bin/
+lib/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+Testing/
+CTestTestfile.cmake
+
+# =========================
+# Generated files
+# =========================
+*.o
+*.obj
+*.lo
+*.la
+*.lai
+*.a
+*.so
+*.so.*
+*.dll
+*.dylib
+*.lib
+*.exe
+*.out
+
+# =========================
+# Logs & temp
+# =========================
+*.log
+*.tmp
+*.swp
+*.swo
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.code-workspace
+
+# =========================
+# STM32/Embedded specific
+# =========================
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# =========================
+# Backup files
+# =========================
+*~
+*.bak
+*.orig
