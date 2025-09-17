@@ -31,7 +31,17 @@ extern "C" {
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include <stdio.h>
+#include <stdarg.h>
+#include <string.h>
+#include <stdint.h>
+#include <stdbool.h>
 
+#include "gpio.h"
+#include "usart.h"
+#include "memorymap.h"
+#include "variables.h"
+#include "functions.h"
 /* USER CODE END Includes */
 
 /* Exported types ------------------------------------------------------------*/
@@ -57,6 +67,14 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define CAMERAPWDN_Pin GPIO_PIN_13
+#define CAMERAPWDN_GPIO_Port GPIOF
+#define LED_BUILTIN_Pin GPIO_PIN_7
+#define LED_BUILTIN_GPIO_Port GPIOG
+#define LCD_BL_Pin GPIO_PIN_12
+#define LCD_BL_GPIO_Port GPIOG
+#define LCD_DC_Pin GPIO_PIN_15
+#define LCD_DC_GPIO_Port GPIOG
 
 /* USER CODE BEGIN Private defines */
 

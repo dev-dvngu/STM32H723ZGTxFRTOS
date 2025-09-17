@@ -19,7 +19,12 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "cmsis_os.h"
+#include "dcmi.h"
+#include "i2c.h"
 #include "memorymap.h"
+#include "octospi.h"
+#include "sdmmc.h"
+#include "spi.h"
 #include "usart.h"
 #include "gpio.h"
 
@@ -70,7 +75,7 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
-
+  uint32_t sec = 0;
   /* USER CODE END 1 */
 
   /* MPU Configuration--------------------------------------------------------*/
@@ -95,6 +100,11 @@ int main(void)
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
   MX_USART1_UART_Init();
+  MX_DCMI_Init();
+  MX_I2C4_Init();
+  MX_OCTOSPI1_Init();
+  MX_SDMMC1_SD_Init();
+  MX_SPI6_Init();
   /* USER CODE BEGIN 2 */
 
   /* USER CODE END 2 */
